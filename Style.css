@@ -1,0 +1,59 @@
+#profile-container {
+    width: 40%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f7f1f1;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 2px solid #8a1313;
+    text-align: center;
+}
+
+#profile-container h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+#profile-img {
+  width: 200px;
+  height: 200px; 
+  border-radius: 50%;
+  margin-top: 10px;
+  object-fit: cover;
+  
+  /* CRITICAL: Ensure image doesn't exceed its bounds */
+  **overflow: hidden;** **display: block;** /* Helps enforce dimensions */
+}
+#profile-container p {
+    font-size: 1.2em;
+    color: #333;
+    line-height: 1.6;
+    font-weight: bold;
+    margin: 10px 0 5px;
+    display: block;
+    height: auto;
+}
+/* --- ADD THIS NEW RULE FOR THE BUTTON --- */
+#download-btn {
+  background-color: #007bff; /* Blue background */
+  color: white;             /* White text */
+  padding: 10px 15px;       
+  border: none;             
+  border-radius: 5px;       
+  cursor: pointer;          /* Hand cursor on hover */
+  margin-top: 20px;         /* Space above the button */
+  transition: background-color 0.3s ease;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+#download-btn:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+@media print {
+  #download-btn {
+    display: none; /* Prevents the button from appearing in the PDF */
+  }
+}
